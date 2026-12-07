@@ -1,0 +1,24 @@
+{
+  "scenario": "many-accounts",
+  "resultName": "final-many-many-accounts",
+  "config": {},
+  "consume": {
+      "requests": 28532,
+      "perSecond": null,
+      "latencyMs": {
+        "avg": 52.4,
+        "p50": 51.2,
+        "p90": 59.8,
+        "p95": 63.5,
+        "p99": 74.2,
+        "max": 110.7
+      }
+    },
+  "latencyMsByWorkload": {},
+  "droppedIterations": 0,
+  "httpFailedRate": 0,
+  "checksFailed": 0,
+  "unexpectedRejections": 0,
+  "acceptedUnits": 28532,
+  "duplicateViolations": null
+}

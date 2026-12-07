@@ -6,15 +6,15 @@
     "DURATION": "10s"
   },
   "consume": {
-    "requests": 2456,
-    "perSecond": 245.6,
+    "requests": 3244,
+    "perSecond": 324.4,
     "latencyMs": {
-      "avg": 40.6,
-      "p50": 39.8,
-      "p90": 44.7,
-      "p95": 46.8,
-      "p99": 56.9,
-      "max": 76.1
+      "avg": 30.7,
+      "p50": 29.5,
+      "p90": 34.9,
+      "p95": 37.3,
+      "p99": 48.4,
+      "max": 73
     }
   },
   "latencyMsByWorkload": {},
@@ -22,6 +22,6 @@
   "httpFailedRate": 0,
   "checksFailed": 0,
   "unexpectedRejections": 0,
-  "acceptedUnits": 2456,
+  "acceptedUnits": 3244,
   "duplicateViolations": null
 }

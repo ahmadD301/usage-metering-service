@@ -1,0 +1,14 @@
+ calls | total_ms | mean_ms |                                           query                                            
+-------+----------+---------+--------------------------------------------------------------------------------------------
+ 28532 |     9035 |   0.317 | WITH req AS ( INSERT INTO requests (account_id, user_id, request_id, units, fingerprint, o
+ 28532 |     7616 |   0.267 | SELECT (SELECT json_build_object($6, rq.fingerprint, $7, rq.decision) FROM requests rq WHE
+ 28532 |     3631 |   0.127 | SELECT (SELECT json_build_object($4, rq.fingerprint, $5, rq.decision) FROM requests rq WHE
+ 28558 |     1440 |   0.050 | SELECT $3 FROM account_usage WHERE account_id = $1 AND period_kind = $4 AND period_start =
+ 28792 |     1213 |   0.042 | SELECT a.id, a.name, a.plan_id, a.created_at FROM api_keys k JOIN accounts a ON a.id = k.a
+ 28532 |      458 |   0.016 | SELECT 1 FROM ONLY "public"."users" x WHERE "id" OPERATOR(pg_catalog.=) $1 AND "account_id
+     1 |       30 |  29.955 | WITH scope AS ( SELECT id, name, plan_id FROM accounts WHERE name LIKE $1 || $3 AND ($2::t
+    26 |       22 |   0.865 | INSERT INTO account_usage (account_id, period_kind, period_start, units_used) VALUES ($1, 
+   200 |       22 |   0.112 | INSERT INTO users (account_id, external_id, plan_id) VALUES ($1, $2, $3) RETURNING externa
+ 28592 |       20 |   0.001 | COMMIT
+(10 rows)
+

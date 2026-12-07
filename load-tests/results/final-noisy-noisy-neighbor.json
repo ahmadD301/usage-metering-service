@@ -1,0 +1,41 @@
+{
+  "scenario": "noisy-neighbor",
+  "resultName": "final-noisy-noisy-neighbor",
+  "config": {},
+  "consume": {
+      "requests": 9844,
+      "perSecond": null,
+      "latencyMs": {
+        "avg": 122.3,
+        "p50": 128.3,
+        "p90": 143.1,
+        "p95": 147.4,
+        "p99": 159.4,
+        "max": 169.3
+      }
+    },
+  "latencyMsByWorkload": {
+      "hot": {
+        "avg": 129.9,
+        "p50": 129.2,
+        "p90": 143.6,
+        "p95": 147.7,
+        "p99": 159.9,
+        "max": 169.3
+      },
+      "quiet": {
+        "avg": 5.1,
+        "p50": 4.9,
+        "p90": 5.8,
+        "p95": 6.2,
+        "p99": 7,
+        "max": 12.1
+      }
+    },
+  "droppedIterations": 0,
+  "httpFailedRate": 0,
+  "checksFailed": 0,
+  "unexpectedRejections": 0,
+  "acceptedUnits": 9844,
+  "duplicateViolations": null
+}

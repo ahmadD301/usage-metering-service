@@ -1,0 +1,24 @@
+{
+  "scenario": "retry-storm",
+  "resultName": "final-retry-retry-storm",
+  "config": {},
+  "consume": {
+      "requests": 32868,
+      "perSecond": null,
+      "latencyMs": {
+        "avg": 78.7,
+        "p50": 69,
+        "p90": 107.6,
+        "p95": 143.3,
+        "p99": 208.2,
+        "max": 268.5
+      }
+    },
+  "latencyMsByWorkload": {},
+  "droppedIterations": 0,
+  "httpFailedRate": 0,
+  "checksFailed": 0,
+  "unexpectedRejections": 0,
+  "acceptedUnits": 10956,
+  "duplicateViolations": 0
+}

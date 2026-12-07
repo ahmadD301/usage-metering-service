@@ -1,0 +1,24 @@
+{
+  "scenario": "hot-account",
+  "resultName": "final-hot-hot-account",
+  "config": {},
+  "consume": {
+      "requests": 7874,
+      "perSecond": null,
+      "latencyMs": {
+        "avg": 191,
+        "p50": 188.9,
+        "p90": 216,
+        "p95": 221.2,
+        "p99": 236.8,
+        "max": 260.5
+      }
+    },
+  "latencyMsByWorkload": {},
+  "droppedIterations": 0,
+  "httpFailedRate": 0,
+  "checksFailed": 0,
+  "unexpectedRejections": 0,
+  "acceptedUnits": 7874,
+  "duplicateViolations": null
+}
